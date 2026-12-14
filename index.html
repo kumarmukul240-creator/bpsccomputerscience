@@ -1,0 +1,183 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bihar STET 2026 Computer Science - 3000 MCQ</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div>
+        <h1>💻 Bihar STET 2026</h1>
+        <p>Computer Science | 3000 MCQ Practice Portal</p>
+    </div>
+
+    <button id="darkBtn">🌙 Dark Mode</button>
+</header>
+
+<nav class="navbar">
+    <button onclick="showHome()">🏠 Home</button>
+    <button onclick="startPractice()">📝 Practice</button>
+    <button onclick="startMockTest()">⏱ Mock Test</button>
+    <button onclick="showBookmarks()">⭐ Bookmarks</button>
+</nav>
+
+<main>
+
+<section id="homeSection" class="section">
+
+    <div class="hero">
+        <h2>Computer Science MCQ Practice</h2>
+        <p>
+            Prepare for Bihar STET 2026 with 3000+ Computer Science
+            objective questions.
+        </p>
+
+        <button class="startBtn" onclick="startPractice()">
+            🚀 Start Practice
+        </button>
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>📚 3000+</h3>
+            <p>Computer Science Questions</p>
+        </div>
+
+        <div class="card">
+            <h3>✅ Answer</h3>
+            <p>Correct answer after every question</p>
+        </div>
+
+        <div class="card">
+            <h3>💡 Analysis</h3>
+            <p>Explanation of the correct answer</p>
+        </div>
+
+        <div class="card">
+            <h3>📊 Progress</h3>
+            <p>Track your performance</p>
+        </div>
+
+    </div>
+
+    <h2 class="topicHeading">Topics Covered</h2>
+
+    <div id="topicCards" class="topicCards"></div>
+
+</section>
+
+
+<section id="quizSection" class="section hidden">
+
+    <div class="quizTop">
+
+        <div>
+            <span id="questionNumber"></span>
+        </div>
+
+        <div>
+            Score:
+            <strong id="score">0</strong>
+        </div>
+
+        <div>
+            <span id="timer"></span>
+        </div>
+
+    </div>
+
+    <div class="progressBar">
+        <div id="progress"></div>
+    </div>
+
+    <div class="quizCard">
+
+        <div class="questionMeta">
+            <span id="questionTopic"></span>
+            <span id="difficulty"></span>
+        </div>
+
+        <h2 id="questionText">
+            Loading question...
+        </h2>
+
+        <div id="options"></div>
+
+        <div id="analysis" class="analysis hidden"></div>
+
+        <div class="quizButtons">
+
+            <button onclick="previousQuestion()">
+                ⬅ Previous
+            </button>
+
+            <button onclick="bookmarkQuestion()">
+                ⭐ Bookmark
+            </button>
+
+            <button onclick="nextQuestion()">
+                Next ➡
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="resultSection" class="section hidden">
+
+    <div class="resultCard">
+
+        <h1>🎉 Test Completed</h1>
+
+        <h2 id="finalScore"></h2>
+
+        <div id="resultMessage"></div>
+
+        <button class="startBtn" onclick="startPractice()">
+            🔄 Practice Again
+        </button>
+
+        <button onclick="showHome()">
+            🏠 Home
+        </button>
+
+    </div>
+
+</section>
+
+
+<section id="bookmarkSection" class="section hidden">
+
+    <h2>⭐ Bookmarked Questions</h2>
+
+    <div id="bookmarkList"></div>
+
+</section>
+
+</main>
+
+<footer>
+    <p>
+        Bihar STET 2026 Computer Science Practice Portal
+    </p>
+    <p>
+        For educational and preparation purposes only.
+    </p>
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+</html>
+```
